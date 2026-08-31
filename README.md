@@ -1,15 +1,18 @@
-# Sofa wood-trim removal
+# Sofa edits
 
-Edited living-room photo: the thin wood/metal cap rail on the three sofas is removed. Velvet upholstery, camelback backrest bumps, pillows, and the rest of the room are unchanged.
+Living-room sofa set: wood trim removed, then sofa body and solid dark pillows recolored to fabric swatch **#2** (light silvery greige velvet).
 
 ## Files
 
 | File | Description |
 | --- | --- |
 | `output/original.png` | Original photograph |
-| `output/wood-trim-marked.jpg` | Guide image with red lines on the wood trim |
-| `output/sofa-wood-trim-removed.png` | Edited result |
+| `output/wood-trim-marked.jpg` | Red-line guide for the wood trim |
+| `output/sofa-wood-trim-removed.png` | After removing the wood cap-rail |
+| `output/swatch-2.jpg` | Fabric swatch card; color **2** is the target |
+| `output/sofa-color-swatch2.png` | Final: greige sofa + solid pillows, damask pillows kept |
 
-## Edit
+## Edits
 
-The wood trim along the top of each backrest and the outer arm edges was replaced with a wall/fabric transition so the sofas read as fully upholstered. Interior backrest padding (the concave–convex bumps), pillows, tables, rug, and background were not rewritten.
+1. Remove the thin wood/metal trim on backrests and outer arms. Keep camelback bumps, pillows, and the room.
+2. Recolor the three sofa bodies and the solid dark pillows to swatch 2 (~RGB 176, 177, 176). Keep cream/gold damask pillows, tables, rug, painting, and short dark feet.
