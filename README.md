@@ -15,4 +15,4 @@ Living-room sofa set: wood trim removed, then sofa body and solid dark pillows r
 ## Edits
 
 1. Remove the thin wood/metal trim on backrests and outer arms. Keep camelback bumps, pillows, and the room.
-2. Recolor the three sofa bodies and the solid dark pillows to swatch 2 (~RGB 176, 177, 176). Keep cream/gold damask pillows, tables, rug, painting, and short dark feet.
+2. Recolor only the three sofa bodies and the solid dark pillows to swatch 2 (~RGB 176, 177, 176). Walls, floor, rug, painting, tables, damask pillows, and short dark feet stay the original pixels.
